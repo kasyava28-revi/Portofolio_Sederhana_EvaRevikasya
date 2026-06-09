@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"/>
+    <title>Portofolio | Eva Revikasya</title>
+    <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+    <nav>
+        <h1>Portofolio Eva Revikasya</h1>
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang Saya</a></li>
+            <li><a href="#experience">Pengalaman</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+    <section id="home" class="hero">
+        <h2>Halo, <span>Saya Eva Revikasya</span></h2>
+        <p>Administrasi | Web Developer | Programmer</p>
+        <button onclick="scrollToContact()">Hubungi Saya</button>
+    </section>
+
+    <section id="about" class="section">
+        <h2>Tentang Saya</h2>
+        <p>Saya adalah lulusan Sekolah Menengah Kejuruan 1 Tasikmalaya Jurusan Otomatisasi Tata Kelola Perkantoran dengan passion besar untuk bisa berkarir di bidang administrasi, namun tidak menutup kemungkinan untuk pekerjaan lain, selain itu saya juga tertarik untuk dapat berkarir di bidang industri perakitan, produksi dan operasional pabrik.
+        Saya mencari kesempatan untuk bisa berkontribusi lebih jauh di industri perakitan, produksi dan operasional pabrik untuk bisa mengaplikasikan serta menambah ilmu dan minat yang saya miliki. Mari terhubung di LinkedIn atau bisa menghubungi saya di evarevikasya28@gmail.com</p>
+    </section>
+
+    <section id="experience" class="section">
+        <h2>Pengalaman Kerja</h2>
+        <p style="margin-bottom:20px">Berikut beberapa pengalaman saya:</p>
+        <div class="experience-list">
+            <div class="card">
+                <h3>Pengalaman Kerja 1</h3>
+                <p>Operator Produksi</p>
+                <p>PT Yamaha Music Manufacturing Asia</p>
+                <p>Kawasan Industri MM 2100 Selatan, Jl. Irian Blok BI EE No.3, Danau Indah, Kec. Cibitung, Kabupaten Bekasi, Jawa Barat.</p>
+            </div>
+
+            <div class="card">
+                <h3>Pengalaman Kerja 2</h3>
+                <p>Operator Produksi</p>
+                <p>PT Autoliv Indonesia</p>
+                <p>Jl. Selayar II, Telajung, Kec. Cikarang Bar., Kabupaten Bekasi, Jawa Barat 17530</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="project" class="section">
+        <h2>Project</h2>
+        <p style="margin-bottom: 20px">Beberapa mini projek yang saya kerjakan :</p>
+        <div class="project-list">
+            <div class="card">
+                <h3>Project 1</h3>
+                <p>Web static sederhana menggunakan HTML, CSS, JavaScript</p>
+            </div>
+            <div class="card">
+                <h3>Project 2</h3>
+                <p>Portofolio sederhana menggunakan HTML, CSS, JavaScript</p>  
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="section">
+        <h2>Kontak Saya</h2>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Masukan Nama" required/>
+            <input type="email" placeholder="Masukan Email" required/>
+            <textarea placeholder="Tuliskan pesan Anda" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+        
+        <p id="message"></p>
+
+    </section>
+
+    <footer>&copy; 2026 EvaRevikasya. All rights reserved.</footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

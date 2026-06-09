@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', sans-serif;
+}
+
+body {
+    background: rgb(145, 214, 248);
+    color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px;
+    font-size: 14px;
+    background:rgb(75, 152, 228);
+    background:rgb(145, 214, 248);
+    color: black;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+
+.hero {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero span {
+    color:rgb(3, 60, 109)
+}
+
+.hero button {
+    margin-bottom:20px;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background:rgb(3, 60, 109);
+    color: white;
+    font-weight: bold;
+}
+
+.section {
+    padding: 40px 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section h3 {
+    display: flex;
+    flex-direction: column;
+    gap: 40;
+    margin: auto;
+    text-align: center;
+  
+}
+    
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.experience-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240, 1fr)) ;
+    gap: 20px;
+}
+
+.card {
+    background: rgb(46, 113, 152);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    padding: 10px;
+    text-align: center;
+}
+
+button {
+    background: rgb(46, 113, 152);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgb(46, 113, 152);
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
